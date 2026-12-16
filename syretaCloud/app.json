@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "syretaYog",
+  "name": "syretaYog",
+  "tagline": "MySQL/MariaDB-Client mit SQL-Editor, Schema- und Datenabgleich",
+  "category": "Datenbank",
+  "exe": "syretaYog.exe",
+  "upgradeCode": "220129EC-6B81-43F2-9332-22191F31481B",
+  "registryKey": "Software\\syreta\\syretaYog",
+  "updateManifest": "sqldpo-update.json",
+  "dataFolder": "syretaYog",
+  "extensions": true,
+  "vpn": "extension"
+}
